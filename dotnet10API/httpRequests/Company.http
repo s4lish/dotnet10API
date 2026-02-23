@@ -1,0 +1,5 @@
+@address = http://localhost:5018
+
+GET {{address}}/api/Company
+Accept:application/json
+
