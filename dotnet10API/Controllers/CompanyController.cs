@@ -7,8 +7,8 @@ namespace dotnet10API.Controllers
     [ApiController]
     public class CompanyController : ControllerBase
     {
-
-        public ActionResult Get()
+        [HttpGet]
+        public IActionResult Get()
         {
 
             return Ok(new
